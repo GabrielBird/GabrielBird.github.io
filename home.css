@@ -62,3 +62,4 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 .shots img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
 @media (max-width:760px){.feature{grid-template-columns:1fr}.feature .art{height:auto}}
 @media (max-width:560px){.shots{grid-template-columns:1fr}.top{flex-direction:column;align-items:flex-start;gap:10px}.top nav{gap:14px;font-size:15px}}
+.games{font:400 24px/1.1 'Lilita One',sans-serif;margin:28px 0 6px}
