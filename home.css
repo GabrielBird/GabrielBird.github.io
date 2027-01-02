@@ -69,3 +69,4 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 .card h3 a{color:inherit}
 .card h3 a:hover{color:var(--orange)}
 .feature .about .btn{margin-top:4px}
+.feature.slop .art{height:auto;align-self:center}
