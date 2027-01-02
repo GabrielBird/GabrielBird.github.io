@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gabrielbird.github.io/nextstop/sitemap.xml
+Sitemap: https://gabrielbird.github.io/sitemap.xml
