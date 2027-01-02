@@ -50,7 +50,7 @@ a.card:hover{transform:translateY(-2px);border-color:var(--orange);color:var(--t
 footer{border-top:1px solid var(--line);margin-top:30px;padding:24px 0 40px;color:var(--muted);font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-between}
 @media (max-width:760px){.top{padding:16px 22px}.top .me{white-space:nowrap;font-size:20px}.top nav{gap:12px;font-size:15px}.hero{grid-template-columns:1fr;padding-top:24px}.hero .mark{max-width:300px;order:-1}}
-@media (max-width:430px){.top nav a[href$="#contact"]{display:none}}
+@media (max-width:430px){.top nav a[href$="#contact"],.top nav a[href$="#follow"]{display:none}}
 .card .get{margin-top:6px;font-weight:900}
 
 .feature{display:grid;grid-template-columns:1.25fr 1fr;background:var(--ink2);border:1px solid var(--line);border-radius:16px;overflow:hidden}
@@ -63,3 +63,6 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:10px 24px;justify-content:space-bet
 @media (max-width:760px){.feature{grid-template-columns:1fr}.feature .art{height:auto}}
 @media (max-width:560px){.shots{grid-template-columns:1fr}.top{flex-direction:column;align-items:flex-start;gap:10px}.top nav{gap:14px;font-size:15px}}
 .games{font:400 24px/1.1 'Lilita One',sans-serif;margin:28px 0 6px}
+.card h3 a{color:inherit}
+.card h3 a:hover{color:var(--orange)}
+.feature .about .btn{margin-top:4px}
